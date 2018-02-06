@@ -1,0 +1,2 @@
+Welcome to the AndroidApp wiki!
+Pune Travelogue is a tourist guide App for the people new to Pune. It consisted of places to Visit,Food,Shopping and had the google map integrated which would calculate the shortest distance to reach it.Had also integrated Yahoo weather API for the weather related information and the nearby hospitals,theaters,airports,railway stations,petrol pumps in the radius of 2 kilometers.
